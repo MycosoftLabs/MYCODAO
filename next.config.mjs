@@ -16,8 +16,7 @@ const nextConfig = {
   output: "standalone",
   async redirects() {
     return [
-      /** Phantom OAuth returns to origin root; SPA lives under /blocks/. */
-      { source: "/", destination: "/blocks/", permanent: false },
+      /** "/" is now the marketing homepage. Blocks hostnames redirect "/" to /blocks/ in middleware.js. */
       { source: "/pulse", destination: "/blocks/", permanent: true },
       { source: "/pulse/", destination: "/blocks/", permanent: true },
       { source: "/pulse/:path*", destination: "/blocks/:path*", permanent: true },

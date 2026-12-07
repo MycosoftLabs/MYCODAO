@@ -9,8 +9,34 @@ module.exports = {
     "!./public/blocks/**",
   ],
   theme: {
-    // Extend with Figma tokens when rebuilding marketing + aligning dashboard (see docs/DASHBOARD_PHASE1_AND_FIGMA_NEXT_PHASE_APR14_2026.md)
-    extend: {},
+    extend: {
+      // Marketing site palette, taken from the Webflow shared CSS (--base-color-brand--*).
+      // Blocks keeps --accent-green / --accent-gold and stone-* classes untouched.
+      colors: {
+        myco: {
+          light: "#fffdfa",
+          "light-grey": "#f7f2ed",
+          "medium-grey": "#dfddd3",
+          "dark-grey": "#8c8a83",
+          red: "#e5353a",
+          "dark-orange": "#ec6426",
+          "light-orange": "#ff925f",
+          yellow: "#ffe057",
+          "light-green": "#b3d762",
+          "dark-green": "#667b38",
+          "baby-blue": "#a7e5f5",
+          "sky-blue": "#c2f3ff",
+          "light-indigo": "#6460a7",
+          "dark-indigo": "#3b395e",
+          purple: "#a74ced",
+          ink: "#111111",
+        },
+      },
+      fontFamily: {
+        display: ["var(--font-autoscape)", "ui-serif", "Georgia", "serif"],
+        body: ["var(--font-rubik)", "ui-sans-serif", "system-ui", "sans-serif"],
+      },
+    },
   },
   plugins: [],
 };
