@@ -30,14 +30,15 @@ export default function AddToCartButton({ variantId, isAvailable }) {
         type="button"
         disabled={!isAvailable || isLoading}
         onClick={handleClick}
-        className="inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-myco-ink px-8 text-base font-medium text-myco-light hover:bg-myco-red disabled:cursor-not-allowed disabled:opacity-50 md:w-auto"
+        className="button is-large w-button"
+        style={!isAvailable || isLoading ? { cursor: "not-allowed", opacity: 0.6 } : undefined}
       >
         {!isAvailable ? "Sold out" : isLoading ? "Opening checkout…" : "Buy now"}
       </button>
       {hasError ? (
-        <p role="alert" className="mt-2 text-sm text-myco-red">
-          Checkout is unavailable right now. Please try again shortly.
-        </p>
+        <div role="alert" className="form_message-error">
+          <div>Checkout is unavailable right now. Please try again shortly.</div>
+        </div>
       ) : null}
     </div>
   );

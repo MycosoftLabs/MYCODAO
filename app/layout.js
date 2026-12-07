@@ -1,4 +1,3 @@
-import "./globals.css";
 import { autoscape, rubik } from "./fonts";
 
 export const metadata = {
@@ -16,13 +15,14 @@ export const viewport = {
 };
 
 /**
- * Root layout is intentionally bare. Route groups add their own shell:
- *   (marketing)  public site, RSC-first, no dashboard polling
- *   (app)        Blocks / terminal-adjacent routes wrapped in PulseProviderWrapper
+ * Root layout is intentionally bare and loads no global CSS. Route groups add their own shell:
+ *   (marketing)  Webflow port of mycodao.com (Webflow CSS + runtime)
+ *   (app)        Blocks / terminal-adjacent routes (Tailwind globals.css + PulseProviderWrapper)
+ * suppressHydrationWarning: the Webflow head script adds w-mod-* classes to <html> before hydration.
  */
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`h-full ${autoscape.variable} ${rubik.variable}`}>
+    <html lang="en" className={`h-full ${autoscape.variable} ${rubik.variable}`} suppressHydrationWarning>
       <body className="min-h-dvh antialiased">{children}</body>
     </html>
   );

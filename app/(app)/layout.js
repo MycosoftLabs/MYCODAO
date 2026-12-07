@@ -1,3 +1,4 @@
+import "../globals.css";
 import PulseProviderWrapper from "@/components/PulseProviderWrapper";
 
 /** Dashboard-style routes (token, tissue accession). Keeps the existing Pulse provider and look. */
