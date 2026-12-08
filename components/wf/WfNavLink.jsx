@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const MARKETING_PREFIXES = ["/science", "/about", "/projects", "/dao", "/fungip", "/proposal", "/privacy-policy", "/terms-of-service", "/store"];
+const MARKETING_PREFIXES = ["/science", "/about", "/projects", "/dao", "/fungip", "/proposal", "/token", "/privacy-policy", "/terms-of-service", "/store"];
 
 function isMarketingPath(pathname) {
   return pathname === "/" || MARKETING_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
@@ -18,7 +18,8 @@ function isMarketingPath(pathname) {
 export default function WfNavLink({ href, className, children, ...rest }) {
   const pathname = usePathname() || "/";
   const target = href.split(/[?#]/)[0] || "/";
-  const isCurrent = target === pathname;
+  // A link with a #fragment (e.g. /token#get-myco) is an in-page action, not the "current page" tab.
+  const isCurrent = target === pathname && !href.includes("#");
   const classes = [className, isCurrent ? "w--current" : null].filter(Boolean).join(" ") || undefined;
   const props = { ...rest, href, className: classes, "aria-current": isCurrent ? "page" : undefined };
 

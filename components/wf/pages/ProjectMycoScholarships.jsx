@@ -12,7 +12,7 @@ export default function ProjectMycoScholarships() {
               <div className="text-align-center">
                 <div className="margin-bottom margin-xlarge">
                   <div className="project_image-wrapper">
-                    <img src="/assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298.jpg" loading="lazy" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298-p-500.jpg 500w, /assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298-p-800.jpg 800w, /assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298.jpg 1080w" className="image-global" />
+                    <img src="/assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298.jpg" loading="eager" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298-p-500.jpg 500w, /assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298-p-800.jpg 800w, /assets/mycodao/wf/img/67ee433963f0cb4da96a91e2_e7877947-fee1-4f2b-ab88-e36ffe04c0ed-1_all_20298.jpg 1080w" className="image-global" />
                   </div>
                 </div>
                 <div className="margin-bottom margin-medium">
@@ -74,7 +74,7 @@ export default function ProjectMycoScholarships() {
                   </div>
                   <div className="plan_grid-block">
                     <div className="plan_image-wrapper">
-                      <img src="/assets/mycodao/wf/img/67d42739636a256977d01b61_NAMA-Plan-3-copy.webp" loading="lazy" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d42739636a256977d01b61_NAMA-Plan-3-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d42739636a256977d01b61_NAMA-Plan-3-copy.webp 790w" className="image-global" />
+                      <img src="/assets/mycodao/wf/img/67d42739636a256977d01b61_NAMA-Plan-3-copy.webp" loading="eager" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d42739636a256977d01b61_NAMA-Plan-3-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d42739636a256977d01b61_NAMA-Plan-3-copy.webp 790w" className="image-global" />
                     </div>
                     <div className="w-richtext">
                       <p>
@@ -141,7 +141,7 @@ export default function ProjectMycoScholarships() {
                 </p>
                 <figure style={{ maxWidth: "1440pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d426c851d993ac44eaac31_NAMA-Scholarships-Image-1-copy.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d426c851d993ac44eaac31_NAMA-Scholarships-Image-1-copy.webp" />
                   </div>
                   <figcaption>
                     Supporting specialized mycologists pursuing novel projects accelerates groundbreaking discoveries, unlocking fungi’s untapped potential in biotechnology, sustainability, and ecological restoration.
@@ -149,7 +149,7 @@ export default function ProjectMycoScholarships() {
                 </figure>
                 <figure style={{ maxWidth: "1440pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d426dd63a46b7892dd081a_NAMA-Scholarships-image-2-copy.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d426dd63a46b7892dd081a_NAMA-Scholarships-image-2-copy.webp" />
                   </div>
                   <figcaption>
                     By funding a diverse network of clubs, mycologists, and regions, MycoDAO creates an expansive and collective mycological knowledgebase, enhancing collaboration, data sharing, and innovation across the entire fungal science community.

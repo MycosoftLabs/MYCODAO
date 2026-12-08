@@ -12,7 +12,7 @@ export default function ProjectLabInABox() {
               <div className="text-align-center">
                 <div className="margin-bottom margin-xlarge">
                   <div className="project_image-wrapper">
-                    <img src="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png" loading="lazy" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-500.png 500w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-800.png 800w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1080.png 1080w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1600.png 1600w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png 1680w" className="image-global" />
+                    <img src="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png" loading="eager" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-500.png 500w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-800.png 800w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1080.png 1080w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1600.png 1600w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png 1680w" className="image-global" />
                   </div>
                 </div>
                 <div className="margin-bottom margin-medium">
@@ -81,7 +81,7 @@ export default function ProjectLabInABox() {
                   </div>
                   <div className="plan_grid-block">
                     <div className="plan_image-wrapper">
-                      <img src="/assets/mycodao/wf/img/67d41db4e8f9f544e6109ff1_Lab-plan-image-3-copy.webp" loading="lazy" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d41db4e8f9f544e6109ff1_Lab-plan-image-3-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d41db4e8f9f544e6109ff1_Lab-plan-image-3-copy.webp 790w" className="image-global" />
+                      <img src="/assets/mycodao/wf/img/67d41db4e8f9f544e6109ff1_Lab-plan-image-3-copy.webp" loading="eager" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d41db4e8f9f544e6109ff1_Lab-plan-image-3-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d41db4e8f9f544e6109ff1_Lab-plan-image-3-copy.webp 790w" className="image-global" />
                     </div>
                     <div className="w-richtext">
                       <p>
@@ -222,7 +222,7 @@ export default function ProjectLabInABox() {
                 </p>
                 <figure style={{ maxWidth: "1440pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d4212290b0c6d69815ebb6_Lab-in-a-box-interior-copy.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d4212290b0c6d69815ebb6_Lab-in-a-box-interior-copy.webp" />
                   </div>
                   <figcaption>
                     The lab features cutting-edge scientific equipment, including DNA sequencing technology, sterile culturing environments, and automated systems for fungal research and tissue preservation.
@@ -230,7 +230,7 @@ export default function ProjectLabInABox() {
                 </figure>
                 <figure style={{ maxWidth: "1440pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d4213050ebcadfc79a018a_Lab-in-a-box-model-copy.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d4213050ebcadfc79a018a_Lab-in-a-box-model-copy.webp" />
                   </div>
                   <figcaption>
                     The design follows a carefully optimized wireframe model, ensuring maximum functionality, ergonomic workflow, and efficient use of space, making each lab suitable for deployment in various environments.

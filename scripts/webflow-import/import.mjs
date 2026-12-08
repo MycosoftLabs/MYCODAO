@@ -71,8 +71,15 @@ const PAGES = [
   { route: "/proposal", dir: "proposal", component: "Proposal" },
   { route: "/privacy-policy", dir: "privacy-policy", component: "PrivacyPolicy" },
   { route: "/terms-of-service", dir: "terms-of-service", component: "TermsOfService" },
-  // Ported for review only. The /token route belongs to the (app) group and is not replaced.
-  { route: "/token", dir: "token", component: "TokenMarketing", noRoute: true },
+  // The Blocks token stub moved to /blocks-token (middleware rewrites /token there on Blocks hosts),
+  // so the apex /token is the live Webflow page plus our internal "Get MYCO" portal (#get-myco).
+  {
+    route: "/token",
+    dir: "token",
+    component: "TokenMarketing",
+    extraImport: 'import GetMycoPortal from "@/components/site/GetMycoPortal";',
+    extraJsx: "<GetMycoPortal />",
+  },
 ];
 
 /** Paths served by the (marketing) route group. Anything else gets a full-page <a>. */
@@ -345,7 +352,8 @@ function jsxAttrValue(v) {
 function rewriteHref(href) {
   if (!href) return href;
   let h = href.trim();
-  if (/^https?:\/\/app\.bio\.xyz/i.test(h)) return "/token";
+  // "Get MYCO" used to leave for app.bio.xyz; it now opens the internal portal on /token.
+  if (/^https?:\/\/app\.bio\.xyz/i.test(h)) return "/token#get-myco";
   const m = h.match(/^https?:\/\/(?:www\.)?mycodao\.com(\/[^\s]*)?$/i);
   if (m) {
     const u = new URL(h);
@@ -429,7 +437,16 @@ function emitElement(el, ctx, depth, inSvgParent = false) {
   }
 
   if (lower === "a" && attrs.href !== undefined) {
-    const href = rewriteHref(attrs.href);
+    let href = rewriteHref(attrs.href);
+    // Dead Webflow placeholder links ("#") on real CTAs: point them where their desktop twins go.
+    // Documented deviation from live (live ships these as no-op "#" links).
+    if (href === "#" && !ctx.chrome) {
+      const label = (el.text || "").replace(/\s+/g, " ").trim().toLowerCase();
+      if (label === "join mycodao") {
+        href = "https://discord.gg/srr3tJBExX";
+        attrs.target = "_blank";
+      } else if (label === "submit project") href = "/proposal";
+    }
     attrs.href = href;
     const internal = href.startsWith("/") && !href.startsWith("//");
     // External links that became internal routes (app.bio.xyz -> /token) open in the same tab.
@@ -445,6 +462,13 @@ function emitElement(el, ctx, depth, inSvgParent = false) {
       ctx.imports.add('import Link from "next/link";');
     }
     if (attrs.target === "_blank" && !attrs.rel) attrs.rel = "noopener noreferrer";
+  }
+
+  // Logos and above-the-fold images must not be lazy: a lazy <img> inside a width-less flex item
+  // collapses to 0x0 until it loads, and hero art stays hidden. Chrome (navbar/footer) is always eager.
+  if (lower === "img") {
+    ctx.imgCount = (ctx.imgCount || 0) + 1;
+    if (ctx.chrome || ctx.imgCount <= 4) attrs.loading = "eager";
   }
 
   if (lower === "iframe" && !attrs.title) {
@@ -522,7 +546,8 @@ function extractMetadata(root, route) {
     return rewriteAssetUrls(u);
   };
   const meta = { title, alternates: { canonical: route } };
-  if (description) meta.description = description;
+  // null stops Next from inheriting the root layout description where the live page has none.
+  meta.description = description || null;
   if (ogTitle || ogDescription || ogImage || ogType) {
     meta.openGraph = {};
     if (ogTitle) meta.openGraph.title = ogTitle;
@@ -669,7 +694,11 @@ async function main() {
   // Route files.
   for (const page of PAGES) {
     if (page.noRoute) continue;
-    const content = `${GENERATED}\nimport ${page.component} from "@/components/wf/pages/${page.component}";\n\nexport const metadata = ${serializeObject(page.metadata)};\n\nexport default function Page() {\n  return <${page.component} />;\n}\n`;
+    const extraImport = page.extraImport ? `${page.extraImport}\n` : "";
+    const body = page.extraJsx
+      ? `  return (\n    <>\n      <${page.component} />\n      ${page.extraJsx}\n    </>\n  );`
+      : `  return <${page.component} />;`;
+    const content = `${GENERATED}\nimport ${page.component} from "@/components/wf/pages/${page.component}";\n${extraImport}\nexport const metadata = ${serializeObject(page.metadata)};\n\nexport default function Page() {\n${body}\n}\n`;
     write(routeFilePath(page.route), content);
   }
 

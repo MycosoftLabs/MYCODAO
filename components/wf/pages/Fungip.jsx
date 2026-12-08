@@ -19,11 +19,11 @@ export default function Fungip() {
                   </p>
                 </div>
               </div>
-              <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="lazy" alt="" className="hero_corner-cutout" />
+              <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="eager" alt="" className="hero_corner-cutout" />
             </div>
             <div className="secondary-hero_mobile-wrappers">
               <div className="fungip-hero_mobile-image">
-                <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="lazy" alt="" className="hero_corner-cutout" />
+                <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="eager" alt="" className="hero_corner-cutout" />
               </div>
               <div className="secondary-hero_mobile-text">
                 <div className="container-large">
@@ -419,7 +419,7 @@ export default function Fungip() {
                 </h2>
               </div>
               <div className="grid-rows_content">
-                <img sizes="(max-width: 800px) 100vw, 800px" srcSet="/assets/mycodao/wf/img/67d31a7687e1c794175d5089_species-tokens-p-500.webp 500w, /assets/mycodao/wf/img/67d31a7687e1c794175d5089_species-tokens.webp 800w" alt="" src="/assets/mycodao/wf/img/67d31a7687e1c794175d5089_species-tokens.webp" loading="lazy" className="grid-rows_image" />
+                <img sizes="(max-width: 800px) 100vw, 800px" srcSet="/assets/mycodao/wf/img/67d31a7687e1c794175d5089_species-tokens-p-500.webp 500w, /assets/mycodao/wf/img/67d31a7687e1c794175d5089_species-tokens.webp 800w" alt="" src="/assets/mycodao/wf/img/67d31a7687e1c794175d5089_species-tokens.webp" loading="eager" className="grid-rows_image" />
                 <div id="w-node-d837c84a-7db4-49df-c4c2-bcde742e3ffe-6c554f16" className="grid-rows_content-text">
                   <div className="margin-bottom margin-small">
                     <h2 className="heading-style-h4">
@@ -528,7 +528,7 @@ export default function Fungip() {
                     </div>
                   </div>
                 </div>
-                <img sizes="(max-width: 800px) 100vw, 800px" srcSet="/assets/mycodao/wf/img/67d31a76f24221d9e092ace1_compound-tokens-p-500.webp 500w, /assets/mycodao/wf/img/67d31a76f24221d9e092ace1_compound-tokens.webp 800w" alt="" src="/assets/mycodao/wf/img/67d31a76f24221d9e092ace1_compound-tokens.webp" loading="lazy" className="grid-rows_image" />
+                <img sizes="(max-width: 800px) 100vw, 800px" srcSet="/assets/mycodao/wf/img/67d31a76f24221d9e092ace1_compound-tokens-p-500.webp 500w, /assets/mycodao/wf/img/67d31a76f24221d9e092ace1_compound-tokens.webp 800w" alt="" src="/assets/mycodao/wf/img/67d31a76f24221d9e092ace1_compound-tokens.webp" loading="eager" className="grid-rows_image" />
               </div>
               <div className="grid-rows_content">
                 <img sizes="(max-width: 810px) 100vw, 810px" srcSet="/assets/mycodao/wf/img/67d31a761998b8334ad51a8d_technology-tokens-p-500.webp 500w, /assets/mycodao/wf/img/67d31a761998b8334ad51a8d_technology-tokens.webp 810w" alt="" src="/assets/mycodao/wf/img/67d31a761998b8334ad51a8d_technology-tokens.webp" loading="lazy" className="grid-rows_image" />

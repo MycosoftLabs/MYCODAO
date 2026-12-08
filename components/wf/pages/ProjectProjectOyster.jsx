@@ -12,7 +12,7 @@ export default function ProjectProjectOyster() {
               <div className="text-align-center">
                 <div className="margin-bottom margin-xlarge">
                   <div className="project_image-wrapper">
-                    <img src="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png" loading="lazy" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-500.png 500w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-800.png 800w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-1080.png 1080w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png 1402w" className="image-global" />
+                    <img src="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png" loading="eager" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-500.png 500w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-800.png 800w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-1080.png 1080w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png 1402w" className="image-global" />
                   </div>
                 </div>
                 <div className="margin-bottom margin-medium">
@@ -82,7 +82,7 @@ export default function ProjectProjectOyster() {
                   </div>
                   <div className="plan_grid-block">
                     <div className="plan_image-wrapper">
-                      <img src="/assets/mycodao/wf/img/67d40ece329b1f96574f5678_plan-image-3.png" loading="lazy" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d40ece329b1f96574f5678_plan-image-3-p-500.png 500w, /assets/mycodao/wf/img/67d40ece329b1f96574f5678_plan-image-3.png 730w" className="image-global" />
+                      <img src="/assets/mycodao/wf/img/67d40ece329b1f96574f5678_plan-image-3.png" loading="eager" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d40ece329b1f96574f5678_plan-image-3-p-500.png 500w, /assets/mycodao/wf/img/67d40ece329b1f96574f5678_plan-image-3.png 730w" className="image-global" />
                     </div>
                     <div className="w-richtext">
                       <p>
@@ -170,7 +170,7 @@ export default function ProjectProjectOyster() {
                 </p>
                 <figure style={{ maxWidth: "5464pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d4b0d149a6f8c99c885380_Tijuana-River_CA-Credit-Thisisca.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d4b0d149a6f8c99c885380_Tijuana-River_CA-Credit-Thisisca.webp" />
                   </div>
                   <figcaption>
                     <strong>
@@ -189,7 +189,7 @@ export default function ProjectProjectOyster() {
                 </figure>
                 <figure style={{ maxWidth: "1348px" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d4b0f8238d82d4ce1f8064_tjriverwaterbasin.jpg" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d4b0f8238d82d4ce1f8064_tjriverwaterbasin.jpg" />
                   </div>
                 </figure>
                 <p>

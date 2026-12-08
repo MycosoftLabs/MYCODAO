@@ -12,7 +12,7 @@ export default function ProjectMushroomgo() {
               <div className="text-align-center">
                 <div className="margin-bottom margin-xlarge">
                   <div className="project_image-wrapper">
-                    <img src="/assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo.png" loading="lazy" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo-p-500.png 500w, /assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo-p-800.png 800w, /assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo-p-1080.png 1080w, /assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo.png 1402w" className="image-global" />
+                    <img src="/assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo.png" loading="eager" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo-p-500.png 500w, /assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo-p-800.png 800w, /assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo-p-1080.png 1080w, /assets/mycodao/wf/img/6a2507676409195f8d002338_mushroomgo.png 1402w" className="image-global" />
                   </div>
                 </div>
                 <div className="margin-bottom margin-medium">
@@ -54,7 +54,7 @@ export default function ProjectMushroomgo() {
                   </div>
                   <div className="plan_grid-block">
                     <div className="plan_image-wrapper">
-                      <img src="/assets/mycodao/wf/img/67d4094f629d00d518ea1cd8_plan-image-1.png" loading="lazy" alt="" className="image-global w-dyn-bind-empty" />
+                      <img src="/assets/mycodao/wf/img/67d4094f629d00d518ea1cd8_plan-image-1.png" loading="eager" alt="" className="image-global w-dyn-bind-empty" />
                     </div>
                     <div className="w-dyn-bind-empty w-richtext" />
                   </div>
@@ -144,7 +144,7 @@ export default function ProjectMushroomgo() {
                   </div>
                 </div>
               </div>
-              <img src="/assets/mycodao/wf/img/67cf4517555769557a075425_support-cta-background-image.webp" loading="lazy" alt="" className="support-cta_background-image" />
+              <img src="/assets/mycodao/wf/img/67cf4517555769557a075425_support-cta-background-image.webp" loading="eager" alt="" className="support-cta_background-image" />
               <div className="support-cta_background-color" />
             </div>
           </div>

@@ -25,11 +25,11 @@ export default function Science() {
                   </Link>
                 </div>
               </div>
-              <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="lazy" alt="" className="hero_corner-cutout" />
+              <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="eager" alt="" className="hero_corner-cutout" />
             </div>
             <div className="secondary-hero_mobile-wrappers">
               <div className="science-hero_mobile-image">
-                <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="lazy" alt="" className="hero_corner-cutout" />
+                <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="eager" alt="" className="hero_corner-cutout" />
               </div>
               <div className="secondary-hero_mobile-text">
                 <div className="container-large">
@@ -43,9 +43,9 @@ export default function Science() {
                       <br />
                       MycoDAO is a decentralized community working to advance scientific breakthroughs that use mycelium and mushrooms to solve complex problems to benefit humanity.
                     </p>
-                    <a href="#" className="button w-button">
+                    <Link href="/proposal" className="button w-button">
                       Submit Project
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -61,7 +61,7 @@ export default function Science() {
                 <div className="padding-general">
                   <div className="w-layout-grid mycology_content-grid">
                     <div className="grid_image-wrapper">
-                      <img sizes="(max-width: 1624px) 100vw, 1624px" srcSet="/assets/mycodao/wf/img/67d0695fdb450eebf3d099ed_a227d680af7dce7bf995d8b94f192f60_what-is-mycology-p-500.webp 500w, /assets/mycodao/wf/img/67d0695fdb450eebf3d099ed_a227d680af7dce7bf995d8b94f192f60_what-is-mycology.webp 1624w" alt="" src="/assets/mycodao/wf/img/67d0695fdb450eebf3d099ed_a227d680af7dce7bf995d8b94f192f60_what-is-mycology.webp" loading="lazy" className="mycology_image" />
+                      <img sizes="(max-width: 1624px) 100vw, 1624px" srcSet="/assets/mycodao/wf/img/67d0695fdb450eebf3d099ed_a227d680af7dce7bf995d8b94f192f60_what-is-mycology-p-500.webp 500w, /assets/mycodao/wf/img/67d0695fdb450eebf3d099ed_a227d680af7dce7bf995d8b94f192f60_what-is-mycology.webp 1624w" alt="" src="/assets/mycodao/wf/img/67d0695fdb450eebf3d099ed_a227d680af7dce7bf995d8b94f192f60_what-is-mycology.webp" loading="eager" className="mycology_image" />
                     </div>
                     <div className="grid_content-column">
                       <h2>
@@ -145,7 +145,7 @@ export default function Science() {
                     <div className="lab-field_item-wrapper">
                       <div className="margin-bottom margin-medium">
                         <div className="column_image-wrapper">
-                          <img src="/assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic.webp" loading="lazy" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic-p-500.webp 500w, /assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic-p-800.webp 800w, /assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic-p-1080.webp 1080w, /assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic.webp 1456w" alt="" className="image-global" />
+                          <img src="/assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic.webp" loading="eager" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic-p-500.webp 500w, /assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic-p-800.webp 800w, /assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic-p-1080.webp 1080w, /assets/mycodao/wf/img/67d1c59324f0335bd0ae03e3_culturing-graphic.webp 1456w" alt="" className="image-global" />
                         </div>
                       </div>
                       <div className="column_text-wrapper">

@@ -7,7 +7,7 @@ export default function WfNavbar() {
     <div data-animation="default" className="navbar_component w-nav" data-easing2="ease" fs-scrolldisable-element="smart-nav" data-easing="ease" data-collapse="medium" data-w-id="caf64b8e-9f3f-268a-3a9d-db9588cdce34" role="banner" data-duration="400">
       <div className="navbar_container">
         <WfNavLink href="/" className="navbar_logo-link w-nav-brand">
-          <img loading="lazy" src="/assets/mycodao/wf/img/67cf33a11b87298ed29d9d26_logo.svg" alt="" className="navbar_logo" />
+          <img loading="eager" src="/assets/mycodao/wf/img/67cf33a11b87298ed29d9d26_logo.svg" alt="" className="navbar_logo" />
         </WfNavLink>
         <nav role="navigation" className="navbar_menu is-page-height-tablet w-nav-menu">
           <div className="navbar_menu-links">
@@ -54,7 +54,7 @@ export default function WfNavbar() {
             </div>
           </div>
           <div className="navbar_menu-buttons">
-            <WfNavLink href="/token" className="button is-nav w-button">
+            <WfNavLink href="/token#get-myco" className="button is-nav w-button">
               Get MYCO
             </WfNavLink>
           </div>

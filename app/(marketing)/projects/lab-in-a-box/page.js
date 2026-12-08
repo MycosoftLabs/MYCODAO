@@ -6,6 +6,7 @@ export const metadata = {
   alternates: {
     canonical: "/projects/lab-in-a-box",
   },
+  description: null,
 };
 
 export default function Page() {

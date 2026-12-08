@@ -20,11 +20,11 @@ export default function About() {
                   </p>
                 </div>
               </div>
-              <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="lazy" alt="" className="hero_corner-cutout" />
+              <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="eager" alt="" className="hero_corner-cutout" />
             </div>
             <div className="secondary-hero_mobile-wrappers">
               <div className="team-hero_mobile-image">
-                <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="lazy" alt="" className="hero_corner-cutout" />
+                <img src="/assets/mycodao/wf/img/67d302d9cbd06fe7318d2359_hero-banners-corner-cutouts.svg" loading="eager" alt="" className="hero_corner-cutout" />
               </div>
               <div className="secondary-team_mobile-text">
                 <div className="container-large">
@@ -35,7 +35,7 @@ export default function About() {
                     <p className="heading-style-h6">
                       Welcome to the heart of Mycosoft, where visionary leadership meets passionate expertise. Our team embodies innovation, creativity, and dedication to pushing the boundaries of mycological science and technology.
                     </p>
-                    <a href="#" className="button is-purple-icon w-button">
+                    <a href="https://discord.gg/srr3tJBExX" className="button is-purple-icon w-button" target="_blank" rel="noopener noreferrer">
                       Join MycoDAO
                     </a>
                   </div>
@@ -51,7 +51,7 @@ export default function About() {
             <div className="content-component_indigo">
               <div className="padding-general">
                 <div className="w-layout-grid _2col-grid_team">
-                  <img src="/assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan.png" loading="lazy" width="417" sizes="(max-width: 479px) 48vw, (max-width: 991px) 49vw, 417px" alt="" srcSet="/assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan-p-500.png 500w, /assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan-p-800.png 800w, /assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan.png 1080w" />
+                  <img src="/assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan.png" loading="eager" width="417" sizes="(max-width: 479px) 48vw, (max-width: 991px) 49vw, 417px" alt="" srcSet="/assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan-p-500.png 500w, /assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan-p-800.png 800w, /assets/mycodao/wf/img/67e095279edb8dc34561449f_Illustration_Morgan.png 1080w" />
                   <div className="grid_content-column">
                     <div className="grid_content-block">
                       <div className="margin-bottom margin-small">
@@ -77,7 +77,7 @@ export default function About() {
                       @nodefather
                     </a>
                   </div>
-                  <img src="/assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo.png" loading="lazy" width="417" sizes="(max-width: 479px) 48vw, (max-width: 991px) 49vw, 417px" alt="" srcSet="/assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo-p-500.png 500w, /assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo-p-800.png 800w, /assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo.png 1080w" />
+                  <img src="/assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo.png" loading="eager" width="417" sizes="(max-width: 479px) 48vw, (max-width: 991px) 49vw, 417px" alt="" srcSet="/assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo-p-500.png 500w, /assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo-p-800.png 800w, /assets/mycodao/wf/img/67e0952622349689dfea6b61_Illustration_Abelardo.png 1080w" />
                   <div className="grid_content-column">
                     <div className="grid_content-block">
                       <div className="margin-bottom margin-small">

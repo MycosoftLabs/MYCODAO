@@ -6,6 +6,7 @@ export const metadata = {
   alternates: {
     canonical: "/projects/project-lion",
   },
+  description: null,
 };
 
 export default function Page() {

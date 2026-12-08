@@ -40,7 +40,7 @@ export default function WfFooter() {
                     </WfNavLink>
                   </div>
                   <div className="footer_link-list">
-                    <WfNavLink href="/token" className="footer_link">
+                    <WfNavLink href="/token#get-myco" className="footer_link">
                       Get MYCO
                     </WfNavLink>
                     <WfNavLink href="/proposal" className="footer_link">
@@ -92,12 +92,12 @@ export default function WfFooter() {
               </div>
             </div>
             <div className="footer_corner-cutout">
-              <img src="/assets/mycodao/wf/img/67cf33f496a4faee4a4a0d38_footer-corner-cutout.svg" loading="lazy" alt="" className="footer_corner-cutout-image" />
+              <img src="/assets/mycodao/wf/img/67cf33f496a4faee4a4a0d38_footer-corner-cutout.svg" loading="eager" alt="" className="footer_corner-cutout-image" />
               <WfNavLink href="/" className="footer_logo-link w-inline-block">
-                <img src="/assets/mycodao/wf/img/67cf33a11b87298ed29d9d26_logo.svg" loading="lazy" alt="" className="footer_logo" />
+                <img src="/assets/mycodao/wf/img/67cf33a11b87298ed29d9d26_logo.svg" loading="eager" alt="" className="footer_logo" />
               </WfNavLink>
             </div>
-            <img src="/assets/mycodao/wf/img/67cf34e7565274fbaf739895_footer-background-image.webp" loading="lazy" alt="" className="footer_background-image" />
+            <img src="/assets/mycodao/wf/img/67cf34e7565274fbaf739895_footer-background-image.webp" loading="eager" alt="" className="footer_background-image" />
             <div className="footer_background-color" />
           </div>
         </div>

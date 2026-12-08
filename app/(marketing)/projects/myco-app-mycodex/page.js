@@ -6,6 +6,7 @@ export const metadata = {
   alternates: {
     canonical: "/projects/myco-app-mycodex",
   },
+  description: null,
 };
 
 export default function Page() {

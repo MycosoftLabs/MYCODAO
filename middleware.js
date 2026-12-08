@@ -42,6 +42,11 @@ export function middleware(request) {
     }
   }
 
+  // Blocks hostnames: /token is the compact Blocks token view; the apex /token is the marketing page.
+  if (BLOCKS_HOSTS.has(host) && request.nextUrl.pathname === "/token") {
+    return NextResponse.rewrite(new URL("/blocks-token", request.url));
+  }
+
   // Blocks hostnames: send / to the dashboard.
   if (BLOCKS_HOSTS.has(host) && request.nextUrl.pathname === "/") {
     const dest = new URL("/blocks/", request.url);

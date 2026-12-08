@@ -31,15 +31,45 @@ function loadRuntime() {
   return runtimePromise;
 }
 
+/** React hydration overwrites <html> className, which drops the classes Webflow's own inline script adds. */
+function ensureHtmlModClasses() {
+  const html = document.documentElement;
+  html.classList.add("w-mod-js");
+  if ("ontouchstart" in window || (window.DocumentTouch && document instanceof window.DocumentTouch)) {
+    html.classList.add("w-mod-touch");
+  }
+}
+
+function ix2IsReady(ix2) {
+  try {
+    const data = ix2?.store?.getState?.().ixData;
+    return Boolean(data && data.eventTypeMap && Object.keys(data.eventTypeMap).length > 0);
+  } catch {
+    return false;
+  }
+}
+
 function reinitWebflow() {
   const wf = window.Webflow;
   if (!wf) return;
+  ensureHtmlModClasses();
   wf.destroy();
   wf.ready();
-  wf.require("ix2")?.init();
-  // IX2 page-load triggers (PAGE_START / PAGE_FINISH) only evaluate on this event. The scripts load
-  // after the document is complete, so nothing else fires it and hero elements stay hidden.
-  setTimeout(() => document.dispatchEvent(new CustomEvent("IX2_PAGE_UPDATE")), 0);
+  const ix2 = wf.require("ix2");
+  ix2?.init();
+  // IX2 page-load triggers (PAGE_START / PAGE_FINISH) only evaluate on IX2_PAGE_UPDATE, and IX2 drops
+  // that event if it arrives before its interaction data is loaded. Wait until it is ready (max ~3s),
+  // then fire it once so hero elements are revealed on the first load, not only after a manual kick.
+  let tries = 0;
+  const fire = () => {
+    if (ix2IsReady(ix2) || tries >= 60) {
+      document.dispatchEvent(new CustomEvent("IX2_PAGE_UPDATE"));
+      return;
+    }
+    tries += 1;
+    setTimeout(fire, 50);
+  };
+  fire();
 }
 
 /**

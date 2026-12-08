@@ -12,7 +12,7 @@ export default function ProjectMycoAppMycodex() {
               <div className="text-align-center">
                 <div className="margin-bottom margin-xlarge">
                   <div className="project_image-wrapper">
-                    <img src="/assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy.webp" loading="lazy" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-800.webp 800w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-1080.webp 1080w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-1600.webp 1600w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy.webp 1680w" className="image-global" />
+                    <img src="/assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy.webp" loading="eager" alt="" height="Auto" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-800.webp 800w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-1080.webp 1080w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy-p-1600.webp 1600w, /assets/mycodao/wf/img/67d428fdbc5d0c1f139035f2_MycoDAO-Project-MycoDex-copy.webp 1680w" className="image-global" />
                   </div>
                 </div>
                 <div className="margin-bottom margin-medium">
@@ -64,7 +64,7 @@ export default function ProjectMycoAppMycodex() {
                   </div>
                   <div className="plan_grid-block">
                     <div className="plan_image-wrapper">
-                      <img src="/assets/mycodao/wf/img/67d42d723ba5569a407f1b98_MycoDex-How-it-works-3-copy.webp" loading="lazy" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d42d723ba5569a407f1b98_MycoDex-How-it-works-3-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d42d723ba5569a407f1b98_MycoDex-How-it-works-3-copy.webp 790w" className="image-global" />
+                      <img src="/assets/mycodao/wf/img/67d42d723ba5569a407f1b98_MycoDex-How-it-works-3-copy.webp" loading="eager" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d42d723ba5569a407f1b98_MycoDex-How-it-works-3-copy-p-500.webp 500w, /assets/mycodao/wf/img/67d42d723ba5569a407f1b98_MycoDex-How-it-works-3-copy.webp 790w" className="image-global" />
                     </div>
                     <div className="w-richtext">
                       <p>
@@ -121,7 +121,7 @@ export default function ProjectMycoAppMycodex() {
                 </p>
                 <figure style={{ maxWidth: "1440pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d5168bb0bb8ca2d90e4cc8_MycoDex-Features.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d5168bb0bb8ca2d90e4cc8_MycoDex-Features.webp" />
                   </div>
                   <figcaption>
                     The MycoDEX is a sophisticated fungal data acquisition device equipped with diverse sensors capable of monitoring bioelectric, biochemical, and environmental parameters, enabling comprehensive research and precise ecological management.
@@ -129,7 +129,7 @@ export default function ProjectMycoAppMycodex() {
                 </figure>
                 <figure style={{ maxWidth: "1440pxpx" }} className="w-richtext-align-fullwidth w-richtext-figure-type-image">
                   <div>
-                    <img loading="lazy" alt="" src="/assets/mycodao/wf/img/67d5170182faa31f8bb5e6e9_MycoApp-Features.webp" />
+                    <img loading="eager" alt="" src="/assets/mycodao/wf/img/67d5170182faa31f8bb5e6e9_MycoApp-Features.webp" />
                   </div>
                   <figcaption>
                     The Myco App incentivizes field scientists by rewarding them with MYCO tokens for contributing valuable fungal data, such as specimen photos, environmental readings, and tissue samples, thus creating a monetized citizen-science revenue stream​MycoDAO Whitepaper v1.4.

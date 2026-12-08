@@ -16,6 +16,8 @@ COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 COPY --from=pulse_deps /app/myco-pulse/node_modules ./myco-pulse/node_modules
 ENV NEXT_TELEMETRY_DISABLED=1
+ENV NODE_ENV=production
+# .env.production (gitignored locally) supplies NEXT_PUBLIC_* for the standalone build
 RUN npm run build
 
 FROM node:20-alpine AS runner

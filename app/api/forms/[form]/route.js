@@ -22,6 +22,27 @@ const FORM_SPECS = {
   },
 };
 
+/** Form field name -> Supabase column. Table is RLS-locked; only this server route writes it. */
+const FORM_STORES = {
+  proposal: {
+    table: "dao_proposals",
+    columns: {
+      "Your-Name": "name",
+      "Email-Address": "email",
+      "Affiliated-Institution": "affiliated_institution",
+      "Twitter-X": "twitter_x",
+      LinkedIn: "linkedin",
+      Discord: "discord",
+      Github: "github",
+      "Professional-Background": "professional_background",
+      "Brief-Overview": "brief_overview",
+      "Funding-Amount": "funding_amount",
+      Referral: "referral",
+      "Wallet-Address": "wallet_address",
+    },
+  },
+};
+
 function isUrl(value) {
   try {
     const url = new URL(value);
@@ -76,5 +97,39 @@ export async function POST(request, { params }) {
     return NextResponse.json({ error: `Please check these fields. ${summary}`, fields: errors }, { status: 400 });
   }
 
-  return NextResponse.json({ error: "Form submissions are not connected yet" }, { status: 503 });
+  const store = FORM_STORES[params.form];
+  const baseUrl = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || "").trim().replace(/\/$/, "");
+  const serviceKey = (process.env.SUPABASE_SERVICE_ROLE_KEY || "").trim();
+  if (!store || !baseUrl || !serviceKey) {
+    return NextResponse.json({ error: "Form submissions are not connected yet" }, { status: 503 });
+  }
+
+  const row = {};
+  for (const [field, column] of Object.entries(store.columns)) {
+    const value = typeof body[field] === "string" ? body[field].trim() : "";
+    if (value) row[column] = value;
+  }
+
+  try {
+    const res = await fetch(`${baseUrl}/rest/v1/${store.table}`, {
+      method: "POST",
+      headers: {
+        apikey: serviceKey,
+        Authorization: `Bearer ${serviceKey}`,
+        "Content-Type": "application/json",
+        Prefer: "return=minimal",
+      },
+      body: JSON.stringify(row),
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (!res.ok) {
+      console.error(`forms/${params.form}: insert failed with HTTP ${res.status}`);
+      return NextResponse.json({ error: "We could not save your submission. Please try again shortly." }, { status: 502 });
+    }
+  } catch (err) {
+    console.error(`forms/${params.form}: insert error`, err instanceof Error ? err.message : err);
+    return NextResponse.json({ error: "We could not save your submission. Please try again shortly." }, { status: 502 });
+  }
+
+  return NextResponse.json({ ok: true });
 }

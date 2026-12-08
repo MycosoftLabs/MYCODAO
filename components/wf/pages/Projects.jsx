@@ -38,7 +38,7 @@ export default function Projects() {
                 <div role="list" className="projects_list w-dyn-items">
                   <div role="listitem" className="projects_item w-dyn-item">
                     <div className="projects_image-wrapper">
-                      <img loading="lazy" src="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-500.png 500w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-800.png 800w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-1080.png 1080w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png 1402w" className="image-global" />
+                      <img loading="eager" src="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-500.png 500w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-800.png 800w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster-p-1080.png 1080w, /assets/mycodao/wf/img/6a2509bd99e19a404a6aa26d_projectoyster.png 1402w" className="image-global" />
                     </div>
                     <h2 className="heading-style-h3">
                       Project Oyster
@@ -47,7 +47,7 @@ export default function Projects() {
                       {"We train Pink Oyster Mushrooms to become Salt-Tolerant, so they can survive in the Tijuana Estuary to bioremediate the Tijuana Sewage & Contamination now seeping into the soil, estuary, and ocean. The Tijuana Estuary project is a pilot initiative using trained pink oyster mushrooms (Pleurotus djamor) to clean pollutants and heavy metals from coastal environments. This project addresses environmental degradation while demonstrating the potential of fungal bioremediation."}
                     </div>
                     <div className="grid_button-wrapper">
-                      <img src="/assets/mycodao/wf/img/67cf2ca7a4f0b05877264c41_corner-cutout.svg" loading="lazy" alt="" className="grid_button-cutout" />
+                      <img src="/assets/mycodao/wf/img/67cf2ca7a4f0b05877264c41_corner-cutout.svg" loading="eager" alt="" className="grid_button-cutout" />
                       <div className="grid_button">
                         <Link href="/projects/project-oyster" className="button is-secondary w-button">
                           Learn More
@@ -57,7 +57,7 @@ export default function Projects() {
                   </div>
                   <div role="listitem" className="projects_item w-dyn-item">
                     <div className="projects_image-wrapper">
-                      <img loading="lazy" src="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-500.png 500w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-800.png 800w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1080.png 1080w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1600.png 1600w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png 1680w" className="image-global" />
+                      <img loading="eager" src="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png" alt="" sizes="100vw" srcSet="/assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-500.png 500w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-800.png 800w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1080.png 1080w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box-p-1600.png 1600w, /assets/mycodao/wf/img/67d41b569d2d077e9bd3ee5d_MycoDAO-Project-Lab-In-A-Box.png 1680w" className="image-global" />
                     </div>
                     <h2 className="heading-style-h3">
                       Lab-In-A-Box
@@ -66,7 +66,7 @@ export default function Projects() {
                       The Lab-In-A-Box initiative by MycoDAO introduces a groundbreaking franchise model designed to democratize fungal science and biotechnology. These mobile, modular laboratories provide communities, researchers, and educational institutions with essential tools—including DNA sequencing, culturing flowhoods, microscopy, automated fungal cultivation, and advanced tissue storage.
                     </div>
                     <div className="grid_button-wrapper">
-                      <img src="/assets/mycodao/wf/img/67cf2ca7a4f0b05877264c41_corner-cutout.svg" loading="lazy" alt="" className="grid_button-cutout" />
+                      <img src="/assets/mycodao/wf/img/67cf2ca7a4f0b05877264c41_corner-cutout.svg" loading="eager" alt="" className="grid_button-cutout" />
                       <div className="grid_button">
                         <Link href="/projects/lab-in-a-box" className="button is-secondary w-button">
                           Learn More

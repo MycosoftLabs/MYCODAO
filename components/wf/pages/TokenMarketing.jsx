@@ -19,19 +19,19 @@ export default function TokenMarketing() {
                       The Myco Token is the core digital asset within the MycoDAO ecosystem. It serves as a governance, funding, and transactional tool that enables decentralized decision-making, resource allocation, and incentivization for fungal research and innovation. Myco Token holders participate in shaping the DAO’s direction by voting on proposals, funding scientific projects, and receiving rewards from successful initiatives.
                     </p>
                     <div className="button-group">
-                      <a href="/token" className="button is-myco w-button">
+                      <Link href="/token#get-myco" className="button is-myco w-button">
                         Get MYCO
-                      </a>
+                      </Link>
                       <a href="https://app.realms.today/dao/At93fiCMzEkZWBAHxSNjfk7zUHnF3JcxyCyPjZELjK9Y" target="_blank" className="button is-secondary w-button" rel="noopener noreferrer">
                         Vote with MYCO
                       </a>
                     </div>
                   </div>
-                  <img src="/assets/mycodao/wf/img/67d06d5f2e47993b7d26dbf4_token-hero-image-coins.webp" loading="lazy" sizes="(max-width: 1077px) 100vw, 1077px" srcSet="/assets/mycodao/wf/img/67d06d5f2e47993b7d26dbf4_token-hero-image-coins-p-500.webp 500w, /assets/mycodao/wf/img/67d06d5f2e47993b7d26dbf4_token-hero-image-coins.webp 1077w" alt="" className="token-hero_coin-image" />
+                  <img src="/assets/mycodao/wf/img/67d06d5f2e47993b7d26dbf4_token-hero-image-coins.webp" loading="eager" sizes="(max-width: 1077px) 100vw, 1077px" srcSet="/assets/mycodao/wf/img/67d06d5f2e47993b7d26dbf4_token-hero-image-coins-p-500.webp 500w, /assets/mycodao/wf/img/67d06d5f2e47993b7d26dbf4_token-hero-image-coins.webp 1077w" alt="" className="token-hero_coin-image" />
                 </div>
               </div>
-              <img src="/assets/mycodao/wf/img/67d1b555dab44b909da2e9eb_Cloud-01.webp" loading="lazy" alt="Graphic of a cloud." className="token-hero_cloud-top" />
-              <img src="/assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds.webp" loading="lazy" sizes="(max-width: 3840px) 100vw, 3840px" srcSet="/assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds-p-500.webp 500w, /assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds-p-1080.webp 1080w, /assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds-p-1600.webp 1600w, /assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds.webp 3840w" alt="Graphic of a cloud." className="token-hero_cloud-bottom" />
+              <img src="/assets/mycodao/wf/img/67d1b555dab44b909da2e9eb_Cloud-01.webp" loading="eager" alt="Graphic of a cloud." className="token-hero_cloud-top" />
+              <img src="/assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds.webp" loading="eager" sizes="(max-width: 3840px) 100vw, 3840px" srcSet="/assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds-p-500.webp 500w, /assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds-p-1080.webp 1080w, /assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds-p-1600.webp 1600w, /assets/mycodao/wf/img/67d1b5564020b89eac4353e2_home-clouds.webp 3840w" alt="Graphic of a cloud." className="token-hero_cloud-bottom" />
               <section className="content-block_section">
                 <div className="margin-global">
                   <div className="container-large">
@@ -98,7 +98,7 @@ export default function TokenMarketing() {
                           Token addresses:
                         </div>
                         <a href="https://solscan.io/account/7sV26wms1E7PbTC3MFHysNPExWL6yE5VFGjuuktYazdH" className="tokenomics_light-block w-inline-block">
-                          <img src="/assets/mycodao/wf/img/67d0863c42f25dcf5ab0b6f2_solana-icon.svg" loading="lazy" alt="" />
+                          <img src="/assets/mycodao/wf/img/67d0863c42f25dcf5ab0b6f2_solana-icon.svg" loading="eager" alt="" />
                           <div>
                             CA Sol
                           </div>
@@ -420,9 +420,9 @@ export default function TokenMarketing() {
                       Becoming a MYCO holder gives you the power to propose projects, and steer the direction of the DAO.
                     </p>
                   </div>
-                  <a href="/token" className="button is-myco w-button">
+                  <Link href="/token#get-myco" className="button is-myco w-button">
                     Get MYCO
-                  </a>
+                  </Link>
                 </div>
                 <img src="/assets/mycodao/wf/img/67d1b5555328002659dbb5ab_Cloud-02.webp" loading="lazy" sizes="(max-width: 645px) 100vw, 645px" srcSet="/assets/mycodao/wf/img/67d1b5555328002659dbb5ab_Cloud-02-p-500.webp 500w, /assets/mycodao/wf/img/67d1b5555328002659dbb5ab_Cloud-02.webp 645w" alt="Graphic of a cloud." className="cta-section_cloud-right" />
                 <img src="/assets/mycodao/wf/img/67d1b555dab44b909da2e9eb_Cloud-01.webp" loading="lazy" alt="Graphic of a cloud." className="cta-section_cloud-left" />
