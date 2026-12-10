@@ -42,3 +42,7 @@ app/natureapp/MYCO-App/
 /tissue/
 data/blocks-nas-dev/
 myco-pulse/_news-current.png
+
+# local build dirs for verify/parity runs
+/.next-verify/
+/.next-parity/

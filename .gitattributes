@@ -1,0 +1,2 @@
+# Mirrored Webflow assets must stay byte-identical to the originals on every checkout.
+public/assets/** -text
